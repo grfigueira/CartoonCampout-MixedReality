@@ -1,0 +1,59 @@
+ManifestFileVersion: 0
+CRC: 2129470336
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1e88e8ebe5190155184444ca519ec4e8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 88f4053155d2c8e8bdeb16c00867b658
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 1e88e8ebe5190155184444ca519ec4e8
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/Materials/OculusTouchForQuestAndRiftS_Material.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/PURPLE_Storage.mat
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Materials/MetaQuestTouchPlusMATphong_left.mat
+- Assets/Materials/Stencil.mat
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProLeft_Material.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/BLACK_Window.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/PINK_Bed.mat
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/Materials/OculusTouchForRift_Material.mat
+- Packages/com.meta.xr.sdk.core/Editor/BuildingBlocks/BlockData/PassthroughWindow/Materials/SelectivePassthrough.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/RED_Couch.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/DARKGRAY_WallArt.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/BLUE_Table.mat
+- Assets/RPGPP_LT/Materials/rpgpp_lt_cloud_a.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/GREEN_Plant.mat
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/batteryIndicator_mat.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/GRAY_Wall.mat
+- Assets/Free HDR Skyboxes Pack/Material/sky-2.mat
+- Assets/Materials/Passthrough.mat
+- Assets/RPGPP_LT/Materials/rpgpp_lt_mat_a.mat
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProRight_Material.mat
+- Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Materials/URP/Prototype_512x512_Blue2.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/RoomBoxEffects.mat
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Materials/MetaQuestTouchPlusMATphong_right.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/ORANGE_Lamp.mat
+- Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/BROWN_Door.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/YELLOW_Screen.mat
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/Materials/OculusTouchForQuest2_MAT.mat
+- Assets/RPGPP_LT/Materials/rpgpp_lt_sky_a.mat
+- Packages/com.meta.xr.mrutilitykit/Core/Materials/WHITE_Other.mat
+Dependencies:
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_hdr0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_png0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_shader0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_tga0

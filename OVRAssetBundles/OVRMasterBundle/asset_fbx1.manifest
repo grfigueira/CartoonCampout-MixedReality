@@ -1,0 +1,75 @@
+ManifestFileVersion: 0
+CRC: 1105927060
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ba0d432b25fefaa410e326f636f55aa9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c0e00cfb9c8873b3a2ae9a0bf437df32
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ba0d432b25fefaa410e326f636f55aa9
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_box_wood_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_rock_01.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_vase_02.fbx
+- Assets/RPGPP_LT/Models/Structures/rpgpp_lt_building_03.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_cloud_02.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_terrain_grass_02.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_terrain_path_01b.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/MetaQuestTouchPro_Right.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/OculusTouchForQuestAndRiftS_Left.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_barrel_01.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/Materials/OculusTouchForRift_Material.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_bowl_metal_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_grass_small_01b.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_package_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_plant_01.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_rake_01.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_sack_01.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_wood_path_01a.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_sky_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_rock_03.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_bird_house_01.fbx
+- Assets/RPGPP_LT/Models/Structures/rpgpp_lt_building_05.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_ladder_01.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/left_touch_controller_model_skel.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_trough_01.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_table_01.fbx
+- Assets/RPGPP_LT/Models/Structures/rpgpp_lt_building_02.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProRight_Material.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/MetaQuestTouchPlus_Right.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_terrain_sand_01.fbx
+Dependencies:
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_mat0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_png0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_shader0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_shadergraph0

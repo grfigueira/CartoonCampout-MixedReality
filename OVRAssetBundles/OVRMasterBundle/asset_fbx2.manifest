@@ -1,0 +1,60 @@
+ManifestFileVersion: 0
+CRC: 2252679762
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2a46e0318ac97953b5c65bba878b4f7a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c0e00cfb9c8873b3a2ae9a0bf437df32
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2a46e0318ac97953b5c65bba878b4f7a
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/Materials/OculusTouchForQuestAndRiftS_Material.fbx
+- Assets/RPGPP_LT/Models/Structures/rpgpp_lt_building_04.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/OculusTouchForQuest2_Right.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_chair_01b.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_bathtub_wood_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_mountain_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_tree_pine_01.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProLeft_Material.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_bush_02.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Materials/MetaQuestTouchPlusRight_Material.fbx
+- Assets/RPGPP_LT/Models/Props/rpgpp_lt_hanger_clothes_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_bush_01.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_tree_02.fbx
+- Assets/RPGPP_LT/Models/Nature/rpgpp_lt_grass_small_01a.fbx
+- Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/MetaQuestTouchPro_Left.fbx
+Dependencies:
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_mat0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_png0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_shader0
+- D:/Game Dev/PassthroughWindowXR/OVRAssetBundles/OVRMasterBundle/asset_tga0

@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 3574219965
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: eb31e2f9dea54964f3be2892f66359cf
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: eb31e2f9dea54964f3be2892f66359cf
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/RPGPP_LT/Textures/rpgpp_lt_tex_a.tga
+- Packages/com.meta.xr.sdk.core/Textures/OculusTouchForQuestAndRiftS/OculusQuestTouchControllerTexture.tga
+- Packages/com.meta.xr.sdk.core/Textures/OculusTouchForQuest2/OculusTouchForQuest2_AlbedoRoughness.tga
+- Assets/RPGPP_LT/Textures/rpgpp_lt_sky_a.tga
+Dependencies: []
